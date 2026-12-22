@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://binya89-sketch.github.io/pipe-thaw-landing/sitemap.xml
