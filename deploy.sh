@@ -24,7 +24,7 @@ for i in 1 2 3 4 5 6; do
   sleep 20
 done
 
-for f in "" og-image.png images/thaw-01.jpg images/thaw-02.jpg images/thaw-03.jpg images/thaw-04.jpg images/thaw-05.jpg robots.txt sitemap.xml; do
+for f in "" og-image.png images/thaw-01.jpg images/thaw-02.jpg images/thaw-03.jpg images/thaw-04.jpg images/thaw-05.jpg images/thaw-06.jpg robots.txt sitemap.xml; do
   printf "%-24s " "/$f"
   curl -s -o /dev/null -w "%{http_code} %{content_type}\n" "${URL}${f}" || true
 done

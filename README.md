@@ -1,30 +1,40 @@
-# 두배로인테리어 — 동파 해빙 랜딩 페이지
+# 두배로 배관 설비 — 동파 해빙 랜딩 페이지
 
 네이버 검색광고 파워링크 랜딩용 모바일 한 장 페이지. 단일 HTML + 인라인 CSS/JS, 외부 라이브러리 없음.
+
+## 공개 주소
+
+https://binya89-sketch.github.io/pipe-thaw-landing/
+
+- 저장소: `binya89-sketch/pipe-thaw-landing` (공개, `main` 브랜치 → GitHub Pages)
+- 번호: `010-8259-3478` (`tel:+821082593478`, 문자 `01082593478`)
 
 ## 파일 구조
 
 ```
-index.html            랜딩 페이지 (전체 내용·스타일·스크립트 포함)
-og-image.png          카카오톡·검색 미리보기 이미지 (1200×630)
-images/thaw-01~05.jpg  현장 작업 사진 5장 (800×800, 원본 그대로)
-images/README.md      사진 목록·교체 안내
-robots.txt            검색 로봇 허용 + 사이트맵 위치
-sitemap.xml           사이트맵 (공개 URL 1개)
-.nojekyll             GitHub Pages Jekyll 처리 끄기
-DEPLOY.md             배포 절차·재개 메모 (저장소 생성 대기 중)
-deploy.sh             푸시 + Pages 활성화 + 확인 스크립트
+index.html             랜딩 페이지 (전체 내용·스타일·스크립트 포함)
+og-image.png           카카오톡·검색 미리보기 이미지 (1200×630)
+images/thaw-01~06.jpg  현장 작업 사진 6장 (800×800)
+images/README.md       사진 목록·교체 안내
+robots.txt             검색 로봇 허용 + 사이트맵 위치
+sitemap.xml            사이트맵 (공개 URL 1개)
+.nojekyll              GitHub Pages Jekyll 처리 끄기
+DEPLOY.md              배포 절차·재개 메모
+deploy.sh              푸시 + Pages 상태/주소 확인 스크립트
 ```
 
-## 공개 주소 (예정)
+## 페이지 구성 (2026-12-30 간결화 개편)
 
-https://binya89-sketch.github.io/pipe-thaw-landing/
+상단 바 → 핵심 문구(`강동구 송파구 구리시 동파해빙` / `지역별 담당 기사가 즉시 출동합니다.`, `전화 상담 후 확정`) → 3가지 선택 + 주소 접수 폼 → 현장 사진 6장 → 최종 전화 CTA → 심플 푸터.
 
-상태: 로컬 git 저장소(`main`) 커밋 완료. GitHub에 빈 공개 저장소 `pipe-thaw-landing`이 만들어지면 `DEPLOY.md` 절차대로 푸시·Pages 활성화.
+- 폼 1~3번은 단일 선택 칩(증상 / 건물 종류 / 수도계량기 위치), 4번은 주소 입력.
+- `문자로 바로 접수하기`는 선택값과 주소를 `[두배로 배관 설비] 동파 해빙 접수` 양식으로 채워 `sms:01082593478` 링크를 연다(iOS `&body=` / Android `?body=`). 빠진 항목이 있으면 안내 후 첫 항목으로 스크롤한다.
+- `접수 내용 복사`는 같은 양식을 클립보드에 복사한다.
+- `전화하기 010-8259-3478` 버튼과 하단 고정 바(전화/문자)가 모든 화면에서 보인다.
 
 ## 수정할 때
 
-- 전화번호: `index.html`에서 `+821038035803`(tel: 링크), `01038035803`(문자 링크·복사), 화면에 보이는 `010-3803-5803`
+- 전화번호: `index.html`에서 `+821082593478`(tel: 링크), `01082593478`(문자 링크·복사), 화면에 보이는 `010-8259-3478`, JSON-LD의 `+82-10-8259-3478`
 - 사진: `images/README.md` 참고 — 같은 파일명으로 덮어쓰면 됩니다.
 - 다른 주소(도메인)로 옮기면 `index.html`의 `canonical`, `og:url`, `og:image`, JSON-LD의 URL과
   `sitemap.xml`, `robots.txt`의 URL을 함께 바꿉니다.
